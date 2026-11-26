@@ -1,0 +1,29 @@
+:root {
+  font-family: "DM Sans", system-ui, sans-serif;
+  font-synthesis: none;
+  color: #252331;
+  background: #eae8e4;
+  --mono: "Space Mono", monospace;
+}
+.shell {
+  --paper: #faf9f6;
+  --line: #dad7d8;
+  --muted: #67636d;
+  --accent: #6440bb;
+  --tint: #e9e0fc;
+  --panel: #221d35;
+  --star: #e0d1ff;
+  --planet-hue: 0deg;
+}
+[data-theme="insta"] {
+  --paper: #fff8f6; --line: #ead3d6; --accent: #a42d63; --tint: #fcdcea;
+  --panel: #371c33; --star: #ffd6e5; --planet-hue: 62deg;
+}
+[data-theme="whatsapp"] {
+  --paper: #f6faf6; --line: #d0ded4; --accent: #216b4d; --tint: #d5efdc;
+  --panel: #162e2a; --star: #c8f7dd; --planet-hue: 235deg;
+}
+[data-theme="telegram"] {
+  --paper: #f6f9fd; --line: #d0dce9; --accent: #226598; --tint: #d9ecfc;
+  --panel: #192c43; --star: #c9e7ff; --planet-hue: 306deg;
+}

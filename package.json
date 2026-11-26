@@ -1,0 +1,33 @@
+{
+  "name": "orbit-chat",
+  "version": "1.0.0",
+  "description": "A local, ephemeral writing room for Chrome.",
+  "license": "MIT",
+  "type": "module",
+  "private": true,
+  "packageManager": "pnpm@10.6.1",
+  "engines": { "node": ">=22.12.0" },
+  "scripts": {
+    "dev": "wxt -b chrome",
+    "build": "wxt build -b chrome",
+    "zip": "wxt zip -b chrome",
+    "check": "wxt prepare && tsc --noEmit",
+    "postinstall": "wxt prepare",
+    "test": "node --test tests/extension.test.mjs"
+  },
+  "dependencies": {
+    "@fontsource/dm-sans": "^5.2.0",
+    "@fontsource/space-mono": "^5.2.0",
+    "lucide-react": "^0.468.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@wxt-dev/module-react": "^1.1.0",
+    "playwright-core": "^1.55.0",
+    "typescript": "^5.8.0",
+    "wxt": "^0.20.0"
+  }
+}
